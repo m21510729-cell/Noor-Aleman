@@ -12,7 +12,7 @@ The app checks `update.json` in this repository; when a newer version exists it 
 
 - الإصدار الحالي | Current version: 2.0.0 (versionCode 9)
 - الحزمة | Package: `com.nooraliman.quran`
-- SHA-256 لملف `noor_aliman_quran_v2.0.0.apk`: `5a25dda61441fca52cb2d2b4a183f974afed773681013f119cb8cfe494787195`
+- SHA-256 لملف `noor_aliman_quran_v2.0.0.apk`: `892f411f03d790b8f810f8aa770a99a54b65406f095aabe346e5856cff8bf8c9`
 - بيانات التحديث | Update metadata: https://raw.githubusercontent.com/m21510729-cell/Noor-Aleman/main/update.json
 
 ## مصادر المحتوى | Content sources
